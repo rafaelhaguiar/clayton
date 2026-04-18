@@ -5,4 +5,5 @@ void main() {
   print('verde');
   print('azul');
   print('amarelo');
+  print('vermelho');
 }
