@@ -3,4 +3,5 @@ void main() {
   print(3);
   print("Rafael");
   print('verde');
+  print('azul');
 }
